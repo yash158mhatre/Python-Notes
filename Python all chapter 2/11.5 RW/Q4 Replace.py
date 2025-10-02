@@ -1,0 +1,6 @@
+data=open("Q4A Replace.txt","r")
+data.read()
+ok=data.replace("RMF","new")
+data=open("Q4A Replace","w")
+data.write(ok)
+data.close()

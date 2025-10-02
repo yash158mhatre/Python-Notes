@@ -1,0 +1,6 @@
+data=open("Q6A Main.txt")
+ok=data.read()
+on=open("Q6A copied.txt","w")
+on.write(ok)
+data.close()
+on.close()

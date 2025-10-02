@@ -1,0 +1,6 @@
+Hello this function is use to write the content.
+This function is use to read the data line by line.
+New line is make by enter.
+This function print the data upto last line.
+Each line has no according to the side no like.
+For this line the line no is 6.

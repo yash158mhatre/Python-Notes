@@ -1,0 +1,8 @@
+open() is used to open a file in different modes like("r"),("w"),("a").
+read() reads the entire file content as a single string.
+readline() reads only one line from the file at a time.
+write() writes content to a file,
+ replacing old content if opened in "w" mode.
+close() is used to properly close the file after reading or writing to 
+free system resources.
+we can add the data without clearing old data

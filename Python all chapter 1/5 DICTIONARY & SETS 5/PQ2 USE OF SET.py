@@ -1,0 +1,11 @@
+# make set input given by user
+s=set()
+a=input("Enter the no: ")
+s.add(a)
+b=input("Enter the no: ")
+s.add(b)
+c=input("Enter the no: ")
+s.add(c)
+d=input("Enter the no: ")
+s.add(d)
+print(set(s))

@@ -1,0 +1,12 @@
+Damper Winding in Synchronous Motor:
+1. Synchronous motors are not self-starting, so damper windings are provided on the pole faces of the rotor. 
+These windings resemble the squirrel cage of an induction motor.
+2. When a 3-phase AC supply is given to the stator, it produces a rotating magnetic field (RMF).
+3. At starting, the DC excitation to the rotor field winding is not applied or has no effect on starting torque.
+4. The RMF cuts the damper winding bars, inducing current and producing torque as in a 3-phase induction motor.
+ This accelerates the rotor.
+5. As the rotor speed nears synchronous speed, DC excitation is applied, and magnetic locking occurs
+ between the stator RMF and rotor field flux.
+6. Once synchronism is achieved, the relative speed between stator RMF and rotor becomes zero,
+ so no EMF is induced in the damper windings, and their effect vanishes.
+7. Additionally, damper windings help to dampen oscillations during load variations and improve motor stability.

@@ -1,0 +1,3 @@
+Damper Winding in Synchronous Motor:
+1. Synchronous motors are not self-starting, so damper windings are provided on the pole faces of the rotor. 
+These windings resemble the squirrel cage of an induction motor.
